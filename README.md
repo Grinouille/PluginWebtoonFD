@@ -5,7 +5,7 @@ Une extension pour navigateur web qui retire les espaces et les ombres entre les
 
 ### [Chrome]([https://exemple.com](https://github.com/Grinouille/PluginWebtoonFD/tree/main/Chrome))
 
-Et c'est tout pour le moment
+### [Firefox]([https://exemple.com](https://github.com/Grinouille/PluginWebtoonFD/tree/main/Chrome))
 
 ## Installer sur Chrome
 
