@@ -1,0 +1,25 @@
+{
+  "manifest_version": 2,
+  "name": "Forum Dessine Webtoon Layout (All Topics)",
+  "version": "1.0.0",
+  "description": "Removes post spacing and shadows from every numbered Forum Dessine topic.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "forum-dessine-webtoon@local"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.forum-dessine.fr/forum/*"
+      ],
+      "css": [
+        "webtoon.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
