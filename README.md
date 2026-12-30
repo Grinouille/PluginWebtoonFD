@@ -5,6 +5,8 @@ Une extension pour navigateur Chrome qui retire les espaces et les ombres entre 
 
 ### Chrome
 
+Et c'est tout pour le moment
+
 ## Installer sur Chrome
 
 1. Télécharger les fichiers
