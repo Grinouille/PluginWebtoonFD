@@ -3,9 +3,9 @@ Une extension pour navigateur web qui retire les espaces et les ombres entre les
 
 ## Navigateurs web couverts
 
-### [Chrome]([https://exemple.com](https://github.com/Grinouille/PluginWebtoonFD/tree/main/Chrome))
+### Chrome
 
-### [Firefox]([https://exemple.com](https://github.com/Grinouille/PluginWebtoonFD/tree/main/Chrome))
+### Firefox
 
 ## Installer sur Chrome
 
