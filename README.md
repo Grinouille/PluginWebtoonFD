@@ -1,5 +1,5 @@
 # PluginWebtoonFD
-Une extension pour navigateur Chrome qui retire les espaces et les ombres entre les posts sur tous les topics du ''Forum Dessiné'', un site francophone d'interactions et d'échanges dessinés. Ce retrait permet d'accéder pleinement à une lecture au format webtoon.
+Une extension pour navigateur web qui retire les espaces et les ombres entre les posts sur tous les topics du ''Forum Dessiné'', un site francophone d'interactions et d'échanges dessinés. Ce retrait permet d'accéder pleinement à une lecture au format webtoon.
 
 ## Navigateurs web couverts
 
