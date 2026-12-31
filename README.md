@@ -21,7 +21,7 @@ Une extension pour navigateur web qui retire les espaces et les ombres entre les
 2. Ouvrir `about:debugging#/runtime/this-firefox`dans le navigateur.
 3. Choisir **Load Temporary Add-on…**.
 4. Selectionner le dossier du `manifest.json`.
-5. Recharger une page du Forum Dessiné.
+5. Recharger la page du Forum Dessiné que vous souhaitez lire au format webtoon.
 
 Firefox retire les plug-ins temporaires lorsqu'il est fermé. Pour une installation persistente, l'extension a besoin d'être empaquettée et signée par Mozilla.
 
