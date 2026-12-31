@@ -15,7 +15,7 @@ Une extension pour navigateur web qui retire les espaces et les ombres entre les
 3. Choisir **Charger l'extension non empaquetée** et sélectionner le dossier contenant les fichiers.
 4. Recharger la page du Forum Dessiné que vous souhaitez lire au format webtoon.
 
-## Installation temporaire pour Firefox
+## Installer temporairement pour Firefox
 
 1. Télécharger les fichiers du dossier Firefox (manifest.json ; content.js ; webtoon.css)
 2. Ouvrir `about:debugging#/runtime/this-firefox`dans le navigateur.
