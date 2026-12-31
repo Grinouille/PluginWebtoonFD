@@ -10,17 +10,18 @@ Une extension pour navigateur web qui retire les espaces et les ombres entre les
 ## Installer sur Chrome
 
 1. Télécharger les fichiers du dossier Chrome (manifest.json ; content.js ; webtoon.css)
-2. Ouvrir `chrome://extensions`.
+2. Ouvrir `chrome://extensions` dans le navigateur.
 2. Activer le **Mode développeur**.
 3. Choisir **Charger l'extension non empaquetée** et sélectionner le dossier contenant les fichiers.
 4. Recharger la page du Forum Dessiné que vous souhaitez lire au format webtoon.
 
 ## Installation temporaire pour Firefox
 
-1. Ouvrir `about:debugging#/runtime/this-firefox`.
-2. Choisir **Load Temporary Add-on…**.
-3. Selectionner le dossier du `manifest.json`.
-4. Recharger une page du Forum Dessiné.
+1. Télécharger les fichiers du dossier Firefox (manifest.json ; content.js ; webtoon.css)
+2. Ouvrir `about:debugging#/runtime/this-firefox`dans le navigateur.
+3. Choisir **Load Temporary Add-on…**.
+4. Selectionner le dossier du `manifest.json`.
+5. Recharger une page du Forum Dessiné.
 
 Firefox retire les plug-ins temporaires lorsqu'il est fermé. Pour une installation persistente, l'extension a besoin d'être empaquettée et signée par Mozilla.
 
