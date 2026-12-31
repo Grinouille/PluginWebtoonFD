@@ -8,4 +8,4 @@
 
 Firefox retire les plug-ins temporaires lorsqu'il est fermé. Pour une installation persistente, l'extension a besoin d'être empaquettée et signée par Mozilla.
 
-Vous pouvez toutefois placer le plug-in en barre des favoris.
+Vous pouvez toutefois placer `about:debugging#/runtime/this-firefox` en barre des favoris afin d'activer rapidement le plug-in.
