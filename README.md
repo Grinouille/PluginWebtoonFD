@@ -25,4 +25,4 @@ Une extension pour navigateur web qui retire les espaces et les ombres entre les
 
 Firefox retire les plug-ins temporaires lorsqu'il est fermé. Pour une installation persistente, l'extension a besoin d'être empaquettée et signée par Mozilla.
 
-Vous pouvez toutefois place le plug-in en barre des favoris.
+Vous pouvez toutefois placer le plug-in en barre des favoris.
